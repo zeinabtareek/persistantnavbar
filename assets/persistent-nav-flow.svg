@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two Flutter screen diagrams show a bottom navigation bar visible before and after opening a nested details screen" width="860" height="438" viewBox="0 0 860 438">
+<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#16112a"/><stop offset="1" stop-color="#402449"/></linearGradient></defs>
+<rect x="1" y="1" width="858" height="436" rx="24" fill="url(#sky)" stroke="#755389" stroke-width="2"/>
+<text x="36" y="44" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" font-size="29" font-weight="800" fill="#fff1e5">ONE TAB. TWO SCREENS.</text>
+<text x="38" y="72" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" font-size="16" font-weight="500" fill="#d8c1ec">The bottom navigation stays in place.</text>
+<g transform="translate(110 99)">
+<rect x="0" y="0" width="238" height="276" rx="26" fill="#120f23" stroke="#a487cf" stroke-width="2"/>
+<rect x="11" y="11" width="216" height="254" rx="18" fill="#231b39"/>
+<rect x="96" y="20" rx="3" width="46" height="5" fill="#b4a1d3"/>
+<text x="28" y="63" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" font-size="23" font-weight="700" fill="#f7eefe">Home</text><rect x="26" y="81" width="186" height="41" rx="9" fill="#4a3b64"/><text x="40" y="107" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" font-size="15" font-weight="700" fill="#b0ffdc">Open details  ›</text><rect x="26" y="139" width="186" height="22" rx="7" fill="#382b51"/><rect x="26" y="171" width="163" height="22" rx="7" fill="#382b51"/>
+<path d="M12 214H226" stroke="#a18cbc" opacity=".7"/>
+<path d="M13 215H225V248Q225 265 208 265H30Q13 265 13 248Z" fill="#30274b"/>
+<rect x="26" y="222" width="51" height="32" rx="11" fill="#474060"/>
+<g transform="translate(38 230)" fill="none" stroke="#a7ffe3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7 9-7 9 7v10h-6v-6h-6v6H5Z"/></g>
+<g transform="translate(110 230)" fill="none" stroke="#d0bce7" stroke-width="2.4" stroke-linecap="round"><path d="M2 2h14M2 8h14M2 14h14"/></g>
+<g transform="translate(183 228)" fill="none" stroke="#d0bce7" stroke-width="2.4"><circle cx="8" cy="6" r="4"/><path d="M1 18q7-10 14 0"/></g>
+<text x="119" y="301" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" font-size="14" font-weight="700" fill="#cbb8e5">01  /  TAB SCREEN</text>
+</g>
+<g transform="translate(512 99)">
+<rect x="0" y="0" width="238" height="276" rx="26" fill="#120f23" stroke="#a487cf" stroke-width="2"/>
+<rect x="11" y="11" width="216" height="254" rx="18" fill="#231b39"/>
+<rect x="96" y="20" rx="3" width="46" height="5" fill="#b4a1d3"/>
+<text x="28" y="63" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" font-size="23" font-weight="700" fill="#f7eefe">‹  Details</text><rect x="26" y="82" width="186" height="55" rx="9" fill="#49365e"/><path d="m93 114 17-15 17 15 15-8 19 15H79Z" fill="#db98c6"/><rect x="26" y="153" width="186" height="13" rx="6" fill="#584674"/><rect x="26" y="175" width="136" height="13" rx="6" fill="#584674"/>
+<path d="M12 214H226" stroke="#a18cbc" opacity=".7"/>
+<path d="M13 215H225V248Q225 265 208 265H30Q13 265 13 248Z" fill="#30274b"/>
+<rect x="26" y="222" width="51" height="32" rx="11" fill="#474060"/>
+<g transform="translate(38 230)" fill="none" stroke="#a7ffe3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7 9-7 9 7v10h-6v-6h-6v6H5Z"/></g>
+<g transform="translate(110 230)" fill="none" stroke="#d0bce7" stroke-width="2.4" stroke-linecap="round"><path d="M2 2h14M2 8h14M2 14h14"/></g>
+<g transform="translate(183 228)" fill="none" stroke="#d0bce7" stroke-width="2.4"><circle cx="8" cy="6" r="4"/><path d="M1 18q7-10 14 0"/></g>
+<text x="119" y="301" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" font-size="14" font-weight="700" fill="#cbb8e5">02  /  NESTED SCREEN</text>
+</g>
+<path d="M377 205h105m-15-13 15 13-15 13" fill="none" stroke="#a7ffe3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="430" y="185" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" font-size="12" font-weight="700" fill="#a7ffe3">PUSH ROUTE</text>
+<path d="M350 338h159" stroke="#d8b9ec" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="430" y="366" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" font-size="13" font-weight="700" fill="#ffce9c">SAME BAR</text>
+</svg>
