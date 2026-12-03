@@ -1,4 +1,4 @@
-# Sticky Tabs · Persistent Bottom Navigation in Flutter
+# Sticky Tabs · Flutter Navigation Lab
 
 **Open a details screen from Home without losing the bottom navigation.** This demo shows how to keep the tab bar in the app shell while a tab pushes its own pages.
 
